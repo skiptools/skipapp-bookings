@@ -13,8 +13,8 @@ let package = Package(
         .library(name: "TravelBookingsApp", type: .dynamic, targets: ["TravelBookings"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.4.0"),
-        .package(url: "https://source.skip.tools/skip-ui.git", from: "1.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.4.0"),
+        .package(url: "https://github.com/skiptools/skip-ui.git", from: "1.0.0")
     ],
     targets: [
         .target(name: "TravelBookings", dependencies: (zero ? [] : [.product(name: "SkipUI", package: "skip-ui")]), resources: [.process("Resources")], plugins: skipstone),
